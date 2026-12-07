@@ -54,7 +54,7 @@ Budget-Vs-Actual-Expense-Analyzer/
 **Step 1: Clone the repository**
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+https://github.com/annugupta8278-lab/budget-vs-actual-expense-analyzer.git
 ```
 
 **Step 2: Open the project folder**
