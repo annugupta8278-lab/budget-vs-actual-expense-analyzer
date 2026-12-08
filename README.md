@@ -83,7 +83,3 @@ For Linux/macOS:
 ./analyzer
 ```
 
-## 💻 How to Use
-
-1. Enter the number of expense categories.
-2
